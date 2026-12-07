@@ -1,0 +1,87 @@
+name: Generate event localization report
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'live_English*.bytes'
+      - 'live_SerializedEventBalancingDataContainer.bytes'
+      - '.github/workflows/event-localization.yml'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode and match event names
+        run: |
+          python - <<'PY'
+          import gzip, re, json
+          from pathlib import Path
+          def read(p):
+              b=Path(p).read_bytes()
+              return gzip.decompress(b) if b.startswith(b'\x1f\x8b') else b
+          def fields(b):
+              i=0
+              def var():
+                  nonlocal i
+                  n=shift=0
+                  while True:
+                      c=b[i]; i+=1; n|=(c&127)<<shift
+                      if c<128:return n
+                      shift+=7
+                      if shift>70:raise ValueError()
+              while i<len(b):
+                  k=var(); f,w=k>>3,k&7
+                  if not f:raise ValueError()
+                  if w==0:v=var()
+                  elif w in (1,2,5):
+                      n=var() if w==2 else (8 if w==1 else 4)
+                      if i+n>len(b):raise ValueError()
+                      v=b[i:i+n];i+=n
+                  else:raise ValueError()
+                  yield f,w,v
+          loc={}
+          for p in ['live_EnglishLocaBalancingData.bytes','live_English.bytes']:
+              compressed=Path(p).read_bytes().startswith(b'\x1f\x8b')
+              for f,w,v in fields(read(p)):
+                  if f==(2 if compressed else 1) and w==2:
+                      d={a:c for a,b,c in fields(v) if b==2}
+                      if 1 in d and 2 in d:loc[d[1].decode()]=d[2].decode()
+          ids=set()
+          def walk(b,depth=0):
+              if depth>6:return
+              try:r=list(fields(b))
+              except (ValueError,IndexError):return
+              d={f:v for f,w,v in r if w==0}
+              for f,w,v in r:
+                  if f==1 and w==2 and all(946684800<d.get(k,0)<4102444800 for k in (3,4,5)):
+                      name=v.decode(errors='replace')
+                      if re.fullmatch(r'[a-zA-Z0-9_.-]+',name):ids.add(name);return
+              for f,w,v in r:
+                  if w==2:walk(v,depth+1)
+          walk(read('live_SerializedEventBalancingDataContainer.bytes'))
+          assert ids and loc
+          result={}
+          for id in sorted(ids):
+              base=re.sub(r'_live(?:_.*)?$','',id)
+              parts=base.split('_')
+              typ=next((x for x in parts if x in ('campaign','invasion','event','tournament')),None)
+              theme='_'.join(x for x in parts if x!=typ)
+              keys=[id+'_name',id,base+'_name','event_'+base+'_name']
+              if typ:keys += [f'event_{typ}_{theme}_name',f'event_{theme}_{typ}_name']
+              keys += ['event_'+theme+'_name',theme+'_name']
+              key=next((k for k in keys if k in loc),None)
+              result[id]={'name':loc.get(key),'key':key}
+          Path('event-localization.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+          print('Matched',sum(v['name'] is not None for v in result.values()),'of',len(result))
+          for k,v in result.items():
+              if v['name'] is None:print('UNMATCHED:',k)
+          PY
+      - name: Commit generated report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add event-localization.json
+          git diff --cached --quiet || (git commit -m 'Regenerate event localization report' && git push)
