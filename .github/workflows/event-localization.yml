@@ -49,7 +49,9 @@ jobs:
                   if f==(2 if compressed else 1) and w==2:
                       d={a:c for a,b,c in fields(v) if b==2}
                       if 1 in d and 2 in d:loc[d[1].decode()]=d[2].decode()
+          Path('event-english-strings.json').write_text(json.dumps({k:v for k,v in sorted(loc.items()) if re.search(r'event|hogrider|tinker|pirate|villain|zombie|gungho|campaign|invasion',k,re.I)},ensure_ascii=False,indent=2)+'\n')
           ids=set()
+          records={}
           def walk(b,depth=0):
               if depth>6:return
               try:r=list(fields(b))
@@ -58,11 +60,12 @@ jobs:
               for f,w,v in r:
                   if f==1 and w==2 and all(946684800<d.get(k,0)<4102444800 for k in (3,4,5)):
                       name=v.decode(errors='replace')
-                      if re.fullmatch(r'[a-zA-Z0-9_.-]+',name):ids.add(name);return
+                      if re.fullmatch(r'[a-zA-Z0-9_.-]+',name):ids.add(name);records[name]=[{ 'field':a,'value':c.decode(errors='replace')} for a,b,c in r if b==2];return
               for f,w,v in r:
                   if w==2:walk(v,depth+1)
           walk(read('live_SerializedEventBalancingDataContainer.bytes'))
           assert ids and loc
+          Path('event-record-references.json').write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n')
           result={}
           for id in sorted(ids):
               base=re.sub(r'_live(?:_.*)?$','',id)
@@ -83,5 +86,5 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add event-localization.json
+          git add event-localization.json event-english-strings.json event-record-references.json
           git diff --cached --quiet || (git commit -m 'Regenerate event localization report' && git push)
