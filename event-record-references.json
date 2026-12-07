@@ -1,0 +1,2172 @@
+{
+  "pirate_invasion_live_01": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "zombie_invasion_live_01": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "gungho_wave_live_01": [
+    {
+      "field": 1,
+      "value": "gungho_wave_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_wave_gungho"
+    }
+  ],
+  "ninja_invasion_live_01": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "zombie_invasion_live_02": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "pirate_invasion_live_02": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "winter_invasion_live_01": [
+    {
+      "field": 1,
+      "value": "winter_invasion_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_winter"
+    }
+  ],
+  "ninja_invasion_live_02": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "china_invasion_live_01": [
+    {
+      "field": 1,
+      "value": "china_invasion_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_china"
+    }
+  ],
+  "tinker_invasion_live_01": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "jungle_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "jungle_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_jungle"
+    }
+  ],
+  "pirate_invasion_live_03": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates_5d"
+    }
+  ],
+  "ninja_invasion_live_03": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas_5d"
+    }
+  ],
+  "zombie_invasion_live_03": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "tinker_invasion_live_02": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker_5d"
+    }
+  ],
+  "pirate_invasion_live_04": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "ninja_invasion_live_04": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "zombie_invasion_live_04": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "tinker_invasion_live_03": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "pirate_invasion_live_05": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_05"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates_5d"
+    }
+  ],
+  "sonicdash_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "sonicdash_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_sonic"
+    }
+  ],
+  "tinker_invasion_live_04": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "pirate_invasion_live_06": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_06"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "halloween_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "halloween_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_halloween"
+    }
+  ],
+  "ninja_invasion_live_05": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_05"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "zombie_invasion_live_05": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_05"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "christmas_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "christmas_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_christmas"
+    }
+  ],
+  "villains_invasion_live_01": [
+    {
+      "field": 1,
+      "value": "villains_invasion_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "valentine_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "valentine_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_valentine"
+    }
+  ],
+  "pirate_invasion_live_07": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_07"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "easter_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "easter_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_easter"
+    }
+  ],
+  "villains_invasion_live_02": [
+    {
+      "field": 1,
+      "value": "villains_invasion_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "movie_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "movie_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_movie"
+    }
+  ],
+  "zombie_invasion_live_06": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_06"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "anniversary_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "anniversary_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_anniversary"
+    }
+  ],
+  "tinker_boss_live_01": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker"
+    }
+  ],
+  "jungle_campaign_live_02": [
+    {
+      "field": 1,
+      "value": "jungle_campaign_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_jungle"
+    }
+  ],
+  "ninja_invasion_live_06": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_06"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "sports_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "sports_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_sports"
+    }
+  ],
+  "kraken_boss_live_01": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken"
+    }
+  ],
+  "oktoberfest_campaign_live_01": [
+    {
+      "field": 1,
+      "value": "oktoberfest_campaign_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_oktoberfest"
+    }
+  ],
+  "tinker_invasion_live_05": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_05"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "halloween_campaign_live_02": [
+    {
+      "field": 1,
+      "value": "halloween_campaign_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_halloween"
+    }
+  ],
+  "tinker_boss_live_02": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker"
+    }
+  ],
+  "pirate_invasion_live_08": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_08"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "christmas_campaign_live_02": [
+    {
+      "field": 1,
+      "value": "christmas_campaign_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_christmas"
+    }
+  ],
+  "villains_invasion_live_03": [
+    {
+      "field": 1,
+      "value": "villains_invasion_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "kraken_boss_live_02": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken"
+    }
+  ],
+  "china_invasion_live_02": [
+    {
+      "field": 1,
+      "value": "china_invasion_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_china"
+    }
+  ],
+  "valentine_campaign_live_02": [
+    {
+      "field": 1,
+      "value": "valentine_campaign_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_valentine"
+    }
+  ],
+  "zombie_invasion_live_07": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_07"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "tinker_boss_live_03": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker"
+    }
+  ],
+  "ninja_invasion_live_07": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_07"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_06": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_06"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "hogrider_boss_live_01": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_01"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider"
+    }
+  ],
+  "pirate_invasion_live_09": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_09"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "easter_campaign_live_02": [
+    {
+      "field": 1,
+      "value": "easter_campaign_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_easter"
+    }
+  ],
+  "villains_invasion_live_04": [
+    {
+      "field": 1,
+      "value": "villains_invasion_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "kraken_boss_live_03": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken"
+    }
+  ],
+  "tinker_boss_live_04": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker"
+    }
+  ],
+  "ninja_invasion_live_08": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_08"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "anniversary_campaign_live_02": [
+    {
+      "field": 1,
+      "value": "anniversary_campaign_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_anniversary"
+    }
+  ],
+  "tinker_invasion_live_07": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_07"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker"
+    }
+  ],
+  "pirate_invasion_live_10": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_10"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "hogrider_boss_live_03": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider"
+    }
+  ],
+  "villains_invasion_live_05": [
+    {
+      "field": 1,
+      "value": "villains_invasion_live_05"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "zombie_invasion_live_09": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_09"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "sports_campaign_live_02": [
+    {
+      "field": 1,
+      "value": "sports_campaign_live_02"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_sports"
+    }
+  ],
+  "ninja_invasion_live_09": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_09"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_08": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_08"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "kraken_boss_live_04": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken"
+    }
+  ],
+  "pirate_invasion_live_11": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_11"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "jungle_campaign_live_03": [
+    {
+      "field": 1,
+      "value": "jungle_campaign_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_jungle"
+    }
+  ],
+  "ninja_invasion_live_10": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_10"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_boss_live_05": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_05"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker"
+    }
+  ],
+  "tinker_invasion_live_09": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_09"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "zombie_invasion_live_10": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_10"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "hogrider_boss_live_04": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_04"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider"
+    }
+  ],
+  "halloween_campaign_live_03": [
+    {
+      "field": 1,
+      "value": "halloween_campaign_live_03"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_halloween"
+    }
+  ],
+  "villains_invasion_live_06": [
+    {
+      "field": 1,
+      "value": "villains_invasion_live_06"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "kraken_boss_live_05": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_05"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken"
+    }
+  ],
+  "kraken_boss_live_06": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_06"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken"
+    }
+  ],
+  "pirate_invasion_live_11_2017": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_11_2017"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "ninja_invasion_live_12_2017": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_12_2017"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_boss_live_12_2017": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_12_2017"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_xmas"
+    }
+  ],
+  "christmas_campaign_live_12_2017": [
+    {
+      "field": 1,
+      "value": "christmas_campaign_live_12_2017"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_christmas"
+    }
+  ],
+  "hogrider_boss_live_12_2017": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_12_2017"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_winter"
+    }
+  ],
+  "tinker_invasion_live_01_2018": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_01_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "zombie_invasion_live_01_2018": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_01_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "kraken_boss_live_01_2018": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_01_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_winter"
+    }
+  ],
+  "villains_invasion_live_01_2018": [
+    {
+      "field": 1,
+      "value": "villains_invasion_live_01_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "pirate_invasion_live_02_2018": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_02_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "valentine_campaign_live_02_2018": [
+    {
+      "field": 1,
+      "value": "valentine_campaign_live_02_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_valentine"
+    }
+  ],
+  "ninja_invasion_live_02_2018": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_02_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_boss_live_02_2018": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_02_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_cosmic"
+    }
+  ],
+  "tinker_invasion_live_03_2018": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_03_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "zombie_invasion_live_03_2018": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_03_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "hogrider_boss_live_03_2018": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_03_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider"
+    }
+  ],
+  "easter_campaign_live_03_2018": [
+    {
+      "field": 1,
+      "value": "easter_campaign_live_03_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_easter"
+    }
+  ],
+  "villain_invasion_live_04_2018": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_04_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "pirate_invasion_live_04_2018": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_04_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "kraken_boss_live_04_2018": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_04_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_hero"
+    }
+  ],
+  "ninja_invasion_live_05_2018": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_05_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_05_2018": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_05_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "tinker_boss_live_05_2018": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_05_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_hero"
+    }
+  ],
+  "zombie_invasion_live_05_2018": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_05_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "villain_invasion_live_06_2018": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_06_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "anniversary_campaign_live_06_2018": [
+    {
+      "field": 1,
+      "value": "anniversary_campaign_live_06_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_anniversary"
+    }
+  ],
+  "pirate_invasion_live_06_2018": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_06_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "ninja_invasion_live_06_2018": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_06_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "hogrider_boss_live_07_2018": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_07_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_july"
+    }
+  ],
+  "tinker_invasion_live_07_2018": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_07_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "zombie_invasion_live_07_2018": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_07_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "kraken_boss_live_07_2018": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_07_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "villain_invasion_live_08_2018": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_08_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "sports_campaign_live_08_2018": [
+    {
+      "field": 1,
+      "value": "sports_campaign_live_08_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_sports"
+    }
+  ],
+  "pirate_invasion_live_08_2018": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_08_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "tinker_boss_live_09_2018": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_09_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "ninja_invasion_live_09_2018": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_09_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_09_2018": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_09_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "kraken_boss_live_09_2018": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_09_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "villain_invasion_live_10_2018": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_10_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "zombie_invasion_live_10_2018": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_10_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "hogrider_boss_live_10_2018": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_10_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_halloween"
+    }
+  ],
+  "halloween_campaign_live_10_2018": [
+    {
+      "field": 1,
+      "value": "halloween_campaign_live_10_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_halloween"
+    }
+  ],
+  "pirate_invasion_live_11_2018": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_11_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "tinker_boss_live_11_2018": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_11_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "ninja_invasion_live_11_2018": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_11_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_11_2018": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_11_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "kraken_boss_live_12_2018": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_12_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_xmas"
+    }
+  ],
+  "christmas_campaign_live_12_2018": [
+    {
+      "field": 1,
+      "value": "christmas_campaign_live_12_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_christmas"
+    }
+  ],
+  "hogrider_boss_live_12_2018": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_12_2018"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_mix"
+    }
+  ],
+  "villain_invasion_live_01_2019": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_01_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "zombie_invasion_live_01_2019": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_01_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "tinker_boss_live_01_2019": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_01_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "ninja_invasion_live_02_2019": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_02_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "valentine_campaign_live_02_2019": [
+    {
+      "field": 1,
+      "value": "valentine_campaign_live_02_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_valentine"
+    }
+  ],
+  "kraken_boss_live_02_2019": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_02_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "pirate_invasion_live_03_2019": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_03_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "hogrider_boss_live_03_2019": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_03_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_mix"
+    }
+  ],
+  "villain_invasion_live_03_2019": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_03_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "tinker_boss_live_03_2019": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_03_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "zombie_invasion_live_03_2019": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_03_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "ninja_invasion_live_04_2019": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_04_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "kraken_boss_live_04_2019": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_04_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "easter_campaign_live_04_2019": [
+    {
+      "field": 1,
+      "value": "easter_campaign_live_04_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_easter"
+    }
+  ],
+  "tinker_invasion_live_05_2019": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_05_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "pirate_invasion_live_05_2019": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_05_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "hogrider_boss_live_05_2019": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_05_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_mix"
+    }
+  ],
+  "villain_invasion_live_05_2019": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_05_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "anniversary_campaign_live_06_2019": [
+    {
+      "field": 1,
+      "value": "anniversary_campaign_live_06_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_anniversary"
+    }
+  ],
+  "zombie_invasion_live_06_2019": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_06_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "ninja_invasion_live_06_2019": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_06_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "hogrider_boss_live_07_2019": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_07_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_july"
+    }
+  ],
+  "tinker_invasion_live_07_2019": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_07_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "pirate_invasion_live_07_2019": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_07_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "kraken_boss_live_07_2019": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_07_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "villain_invasion_live_08_2019": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_08_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "sports_campaign_live_08_2019": [
+    {
+      "field": 1,
+      "value": "sports_campaign_live_08_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_sports"
+    }
+  ],
+  "zombie_invasion_live_08_2019": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_08_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "ninja_invasion_live_09_2019": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_09_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_boss_live_09_2019": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_09_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "tinker_invasion_live_09_2019": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_09_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "kraken_boss_live_09_2019": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_09_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "pirate_invasion_live_10_2019": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_10_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "villain_invasion_live_10_2019": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_10_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "hogrider_boss_live_10_2019": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_10_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_halloween"
+    }
+  ],
+  "halloween_campaign_live_10_2019": [
+    {
+      "field": 1,
+      "value": "halloween_campaign_live_10_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_halloween"
+    }
+  ],
+  "zombie_invasion_live_11_2019": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_11_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "tinker_boss_live_11_2019": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_11_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "ninja_invasion_live_11_2019": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_11_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_11_2019": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_11_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "pirate_invasion_live_12_2019": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_12_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "kraken_boss_live_12_2019": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_12_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_xmas"
+    }
+  ],
+  "christmas_campaign_live_12_2019": [
+    {
+      "field": 1,
+      "value": "christmas_campaign_live_12_2019"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_christmas"
+    }
+  ],
+  "villain_invasion_live_01_2020": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_01_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "zombie_invasion_live_01_2020": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_01_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "hogrider_boss_live_01_2020": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_01_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_mix"
+    }
+  ],
+  "ninja_invasion_live_01_2020": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_01_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_02_2020": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_02_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "valentine_campaign_live_02_2020": [
+    {
+      "field": 1,
+      "value": "valentine_campaign_live_02_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_valentine"
+    }
+  ],
+  "tinker_boss_live_02_2020": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_02_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "pirate_invasion_live_03_2020": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_03_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "kraken_boss_live_03_2020": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_03_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "villain_invasion_live_03_2020": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_03_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "hogrider_boss_live_03_2020": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_03_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_mix"
+    }
+  ],
+  "zombie_invasion_live_04_2020": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_04_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "easter_campaign_live_04_2020": [
+    {
+      "field": 1,
+      "value": "easter_campaign_live_04_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_easter"
+    }
+  ],
+  "tinker_boss_live_04_2020": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_04_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "ninja_invasion_live_05_2020": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_05_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "tinker_invasion_live_05_2020": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_05_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "kraken_boss_live_05_2020": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_05_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "pirate_invasion_live_05_2020": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_05_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "villain_invasion_live_06_2020": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_06_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "anniversary_campaign_live_06_2020": [
+    {
+      "field": 1,
+      "value": "anniversary_campaign_live_06_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_anniversary"
+    }
+  ],
+  "zombie_invasion_live_06_2020": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_06_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "ninja_invasion_live_07_2020": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_07_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "hogrider_boss_live_07_2020": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_07_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_july"
+    }
+  ],
+  "tinker_invasion_live_07_2020": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_07_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "tinker_boss_live_07_2020": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_07_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "pirate_invasion_live_08_2020": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_08_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "tinker_invasion_live_08_2020": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_08_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "sports_campaign_live_08_2020": [
+    {
+      "field": 1,
+      "value": "sports_campaign_live_08_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_sports"
+    }
+  ],
+  "villain_invasion_live_09_2020": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_09_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "kraken_boss_live_09_2020": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_09_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_mix"
+    }
+  ],
+  "zombie_invasion_live_09_2020": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_09_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "ninja_invasion_live_10_2020": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_10_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "hogrider_boss_live_10_2020": [
+    {
+      "field": 1,
+      "value": "hogrider_boss_live_10_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_hogrider_halloween"
+    }
+  ],
+  "tinker_invasion_live_10_2020": [
+    {
+      "field": 1,
+      "value": "tinker_invasion_live_10_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_tinker"
+    }
+  ],
+  "halloween_campaign_live_10_2020": [
+    {
+      "field": 1,
+      "value": "halloween_campaign_live_10_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_halloween"
+    }
+  ],
+  "pirate_invasion_live_11_2020": [
+    {
+      "field": 1,
+      "value": "pirate_invasion_live_11_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_pirates"
+    }
+  ],
+  "tinker_boss_live_11_2020": [
+    {
+      "field": 1,
+      "value": "tinker_boss_live_11_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_tinker_mix"
+    }
+  ],
+  "villain_invasion_live_11_2020": [
+    {
+      "field": 1,
+      "value": "villain_invasion_live_11_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_villains"
+    }
+  ],
+  "zombie_invasion_live_11_2020": [
+    {
+      "field": 1,
+      "value": "zombie_invasion_live_11_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_zombies"
+    }
+  ],
+  "ninja_invasion_live_12_2020": [
+    {
+      "field": 1,
+      "value": "ninja_invasion_live_12_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_invasion_ninjas"
+    }
+  ],
+  "kraken_boss_live_12_2020": [
+    {
+      "field": 1,
+      "value": "kraken_boss_live_12_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_boss_kraken_xmas"
+    }
+  ],
+  "christmas_campaign_live_12_2020": [
+    {
+      "field": 1,
+      "value": "christmas_campaign_live_12_2020"
+    },
+    {
+      "field": 2,
+      "value": "event_campaign_christmas"
+    }
+  ]
+}

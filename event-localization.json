@@ -1,0 +1,870 @@
+{
+  "anniversary_campaign_live_01": {
+    "name": "Epic's Anniversary Party",
+    "key": "event_campaign_anniversary_name"
+  },
+  "anniversary_campaign_live_02": {
+    "name": "Epic's Anniversary Party",
+    "key": "event_campaign_anniversary_name"
+  },
+  "anniversary_campaign_live_06_2018": {
+    "name": "Epic's Anniversary Party",
+    "key": "event_campaign_anniversary_name"
+  },
+  "anniversary_campaign_live_06_2019": {
+    "name": "Epic's Anniversary Party",
+    "key": "event_campaign_anniversary_name"
+  },
+  "anniversary_campaign_live_06_2020": {
+    "name": "Epic's Anniversary Party",
+    "key": "event_campaign_anniversary_name"
+  },
+  "china_invasion_live_01": {
+    "name": "Happy Year of the Rooster!",
+    "key": "event_invasion_china_name"
+  },
+  "china_invasion_live_02": {
+    "name": "Happy Year of the Rooster!",
+    "key": "event_invasion_china_name"
+  },
+  "christmas_campaign_live_01": {
+    "name": "The Holidays are coming!",
+    "key": "event_campaign_christmas_name"
+  },
+  "christmas_campaign_live_02": {
+    "name": "The Holidays are coming!",
+    "key": "event_campaign_christmas_name"
+  },
+  "christmas_campaign_live_12_2017": {
+    "name": "The Holidays are coming!",
+    "key": "event_campaign_christmas_name"
+  },
+  "christmas_campaign_live_12_2018": {
+    "name": "The Holidays are coming!",
+    "key": "event_campaign_christmas_name"
+  },
+  "christmas_campaign_live_12_2019": {
+    "name": "The Holidays are coming!",
+    "key": "event_campaign_christmas_name"
+  },
+  "christmas_campaign_live_12_2020": {
+    "name": "The Holidays are coming!",
+    "key": "event_campaign_christmas_name"
+  },
+  "easter_campaign_live_01": {
+    "name": "The Golden Easter Egg Hunt",
+    "key": "event_campaign_easter_name"
+  },
+  "easter_campaign_live_02": {
+    "name": "The Golden Easter Egg Hunt",
+    "key": "event_campaign_easter_name"
+  },
+  "easter_campaign_live_03_2018": {
+    "name": "The Golden Easter Egg Hunt",
+    "key": "event_campaign_easter_name"
+  },
+  "easter_campaign_live_04_2019": {
+    "name": "The Golden Easter Egg Hunt",
+    "key": "event_campaign_easter_name"
+  },
+  "easter_campaign_live_04_2020": {
+    "name": "The Golden Easter Egg Hunt",
+    "key": "event_campaign_easter_name"
+  },
+  "gungho_wave_live_01": {
+    "name": null,
+    "key": null
+  },
+  "halloween_campaign_live_01": {
+    "name": "Halloween",
+    "key": "event_campaign_halloween_name"
+  },
+  "halloween_campaign_live_02": {
+    "name": "Halloween",
+    "key": "event_campaign_halloween_name"
+  },
+  "halloween_campaign_live_03": {
+    "name": "Halloween",
+    "key": "event_campaign_halloween_name"
+  },
+  "halloween_campaign_live_10_2018": {
+    "name": "Halloween",
+    "key": "event_campaign_halloween_name"
+  },
+  "halloween_campaign_live_10_2019": {
+    "name": "Halloween",
+    "key": "event_campaign_halloween_name"
+  },
+  "halloween_campaign_live_10_2020": {
+    "name": "Halloween",
+    "key": "event_campaign_halloween_name"
+  },
+  "hogrider_boss_live_01": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_01_2020": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_03": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_03_2018": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_03_2019": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_03_2020": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_04": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_05_2019": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_07_2018": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_07_2019": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_07_2020": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_10_2018": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_10_2019": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_10_2020": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_12_2017": {
+    "name": null,
+    "key": null
+  },
+  "hogrider_boss_live_12_2018": {
+    "name": null,
+    "key": null
+  },
+  "jungle_campaign_live_01": {
+    "name": "Into the Jungle",
+    "key": "event_campaign_jungle_name"
+  },
+  "jungle_campaign_live_02": {
+    "name": "Into the Jungle",
+    "key": "event_campaign_jungle_name"
+  },
+  "jungle_campaign_live_03": {
+    "name": "Into the Jungle",
+    "key": "event_campaign_jungle_name"
+  },
+  "kraken_boss_live_01": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_01_2018": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_02": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_02_2019": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_03": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_03_2020": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_04": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_04_2018": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_04_2019": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_05": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_05_2020": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_06": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_07_2018": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_07_2019": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_09_2018": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_09_2019": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_09_2020": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_12_2018": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_12_2019": {
+    "name": null,
+    "key": null
+  },
+  "kraken_boss_live_12_2020": {
+    "name": null,
+    "key": null
+  },
+  "movie_campaign_live_01": {
+    "name": "Angry Birds Movie Fever",
+    "key": "event_campaign_movie_name"
+  },
+  "ninja_invasion_live_01": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_01_2020": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_02": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_02_2018": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_02_2019": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_03": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_04": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_04_2019": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_05": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_05_2018": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_05_2020": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_06": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_06_2018": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_06_2019": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_07": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_07_2020": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_08": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_09": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_09_2018": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_09_2019": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_10": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_10_2020": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_11_2018": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_11_2019": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_12_2017": {
+    "name": null,
+    "key": null
+  },
+  "ninja_invasion_live_12_2020": {
+    "name": null,
+    "key": null
+  },
+  "oktoberfest_campaign_live_01": {
+    "name": "Bavarian Funfair",
+    "key": "event_campaign_oktoberfest_name"
+  },
+  "pirate_invasion_live_01": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_02": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_02_2018": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_03": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_03_2019": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_03_2020": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_04": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_04_2018": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_05": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_05_2019": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_05_2020": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_06": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_06_2018": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_07": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_07_2019": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_08": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_08_2018": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_08_2020": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_09": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_10": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_10_2019": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_11": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_11_2017": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_11_2018": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_11_2020": {
+    "name": null,
+    "key": null
+  },
+  "pirate_invasion_live_12_2019": {
+    "name": null,
+    "key": null
+  },
+  "sonicdash_campaign_live_01": {
+    "name": "Sonic Dash",
+    "key": "event_campaign_sonicdash_name"
+  },
+  "sports_campaign_live_01": {
+    "name": "Epic Sports Tournament",
+    "key": "event_campaign_sports_name"
+  },
+  "sports_campaign_live_02": {
+    "name": "Epic Sports Tournament",
+    "key": "event_campaign_sports_name"
+  },
+  "sports_campaign_live_08_2018": {
+    "name": "Epic Sports Tournament",
+    "key": "event_campaign_sports_name"
+  },
+  "sports_campaign_live_08_2019": {
+    "name": "Epic Sports Tournament",
+    "key": "event_campaign_sports_name"
+  },
+  "sports_campaign_live_08_2020": {
+    "name": "Epic Sports Tournament",
+    "key": "event_campaign_sports_name"
+  },
+  "tinker_boss_live_01": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_01_2019": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_02": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_02_2018": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_02_2020": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_03": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_03_2019": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_04": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_04_2020": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_05": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_05_2018": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_07_2020": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_09_2018": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_09_2019": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_11_2018": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_11_2019": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_11_2020": {
+    "name": null,
+    "key": null
+  },
+  "tinker_boss_live_12_2017": {
+    "name": null,
+    "key": null
+  },
+  "tinker_invasion_live_01": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_01_2018": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_02": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_02_2020": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_03": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_03_2018": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_04": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_05": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_05_2018": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_05_2019": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_05_2020": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_06": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_07": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_07_2018": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_07_2019": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_07_2020": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_08": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_08_2020": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_09": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_09_2018": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_09_2019": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_10_2020": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_11_2018": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "tinker_invasion_live_11_2019": {
+    "name": "Raiding Party",
+    "key": "event_invasion_tinker_name"
+  },
+  "valentine_campaign_live_01": {
+    "name": "Valentine's Day",
+    "key": "event_campaign_valentine_name"
+  },
+  "valentine_campaign_live_02": {
+    "name": "Valentine's Day",
+    "key": "event_campaign_valentine_name"
+  },
+  "valentine_campaign_live_02_2018": {
+    "name": "Valentine's Day",
+    "key": "event_campaign_valentine_name"
+  },
+  "valentine_campaign_live_02_2019": {
+    "name": "Valentine's Day",
+    "key": "event_campaign_valentine_name"
+  },
+  "valentine_campaign_live_02_2020": {
+    "name": "Valentine's Day",
+    "key": "event_campaign_valentine_name"
+  },
+  "villain_invasion_live_01_2019": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_01_2020": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_03_2019": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_03_2020": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_04_2018": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_05_2019": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_06_2018": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_06_2020": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_08_2018": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_08_2019": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_09_2020": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_10_2018": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_10_2019": {
+    "name": null,
+    "key": null
+  },
+  "villain_invasion_live_11_2020": {
+    "name": null,
+    "key": null
+  },
+  "villains_invasion_live_01": {
+    "name": "Super Villains of Piggy Island",
+    "key": "event_invasion_villains_name"
+  },
+  "villains_invasion_live_01_2018": {
+    "name": "Super Villains of Piggy Island",
+    "key": "event_invasion_villains_name"
+  },
+  "villains_invasion_live_02": {
+    "name": "Super Villains of Piggy Island",
+    "key": "event_invasion_villains_name"
+  },
+  "villains_invasion_live_03": {
+    "name": "Super Villains of Piggy Island",
+    "key": "event_invasion_villains_name"
+  },
+  "villains_invasion_live_04": {
+    "name": "Super Villains of Piggy Island",
+    "key": "event_invasion_villains_name"
+  },
+  "villains_invasion_live_05": {
+    "name": "Super Villains of Piggy Island",
+    "key": "event_invasion_villains_name"
+  },
+  "villains_invasion_live_06": {
+    "name": "Super Villains of Piggy Island",
+    "key": "event_invasion_villains_name"
+  },
+  "winter_invasion_live_01": {
+    "name": "The Holidays are coming!",
+    "key": "event_invasion_winter_name"
+  },
+  "zombie_invasion_live_01": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_01_2018": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_01_2019": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_01_2020": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_02": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_03": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_03_2018": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_03_2019": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_04": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_04_2020": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_05": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_05_2018": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_06": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_06_2019": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_06_2020": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_07": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_07_2018": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_08_2019": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_09": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_09_2020": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_10": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_10_2018": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_11_2019": {
+    "name": null,
+    "key": null
+  },
+  "zombie_invasion_live_11_2020": {
+    "name": null,
+    "key": null
+  }
+}
